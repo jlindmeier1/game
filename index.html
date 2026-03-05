@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axolotl Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Axolotl Arcade</h1>
+    <p class="subtitle">Choose a game mode: smash shell bricks or leap over reef obstacles.</p>
+    <section id="menu" class="menu" aria-label="Game mode menu">
+      <button id="playBrick" class="menu-btn">Play Brick Breaker</button>
+      <button id="playRunner" class="menu-btn">Play Axolotl Swim</button>
+    </section>
+    <section class="hud">
+      <div><span id="hud1Label">Score</span>: <span id="hud1Value">0</span></div>
+      <div><span id="hud2Label">Lives</span>: <span id="hud2Value">0</span></div>
+      <div><span id="hud3Label">Level</span>: <span id="hud3Value">0</span></div>
+    </section>
+    <canvas id="gameCanvas" width="900" height="600" aria-label="Axolotl Brick Breaker game area"></canvas>
+    <button id="backToMenu" class="back-btn" type="button">Back To Menu</button>
+    <p id="controlsText" class="controls"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
